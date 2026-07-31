@@ -1,6 +1,10 @@
 import React, { useState } from 'react';
 import { ZoomIn, X, ChevronLeft, ChevronRight, Check, Package, Sparkles, Image as ImageIcon, ExternalLink } from 'lucide-react';
 import { handleAmazonRedirect } from '../utils/analytics';
+import boxFrontImg from '../assets/images/miracle_gro_box_front_1785513501822.jpg';
+import lifestyleImg from '../assets/images/miracle_gro_lifestyle_1785513515878.jpg';
+import usageImg from '../assets/images/miracle_gro_usage_1785513530549.jpg';
+import contentsImg from '../assets/images/miracle_gro_contents_1785513547682.jpg';
 
 interface ProductGalleryProps {
   onNotify?: (loc: string) => void;
@@ -10,28 +14,28 @@ export const ProductGallery: React.FC<ProductGalleryProps> = ({ onNotify }) => {
   const galleryImages = [
     {
       id: 'box-front',
-      src: '/assets/images/miracle_gro_box_front_1785513501822.jpg',
+      src: boxFrontImg,
       title: 'Front Box Packaging',
       badge: 'Official 1.5 lb Box',
       description: 'Miracle-Gro Water Soluble All Purpose Plant Food 1.5 lb (680 g) container with iconic yellow and green branding, formula NPK 24-8-16.',
     },
     {
       id: 'lifestyle-houseplants',
-      src: '/assets/images/miracle_gro_lifestyle_1785513515878.jpg',
+      src: lifestyleImg,
       title: 'Indoor Houseplant Setup',
       badge: 'Indoor Application',
       description: 'Compact box footprint (3.75" × 3.75" × 5.5") ideal for storing near indoor potted plants, monsteras, pothos, and succulents.',
     },
     {
       id: 'where-and-how-to-use',
-      src: '/assets/images/miracle_gro_usage_1785513530549.jpg',
+      src: usageImg,
       title: 'Where & How To Use',
       badge: 'Dual Application',
       description: 'Universal application guide for watering cans (1 tbsp/gal outdoor, 1/2 tsp/gal indoor) or Miracle-Gro Garden Feeder attachment.',
     },
     {
       id: 'contents-and-spoon',
-      src: '/assets/images/miracle_gro_contents_1785513547682.jpg',
+      src: contentsImg,
       title: 'Box Contents & Measuring Spoon',
       badge: 'Includes Measuring Spoon',
       description: 'Includes 1 feeder refill packet of blue water-soluble fertilizer powder and a green dual-sided measuring spoon for precise dosing.',

@@ -2,6 +2,7 @@ import React from 'react';
 import { ExternalLink, PackageCheck, Shield, Sparkles, Check, Zap, Layers, Calendar, Ruler } from 'lucide-react';
 import { handleAmazonRedirect } from '../utils/analytics';
 import { AmazonCtaButton } from './AmazonCtaButton';
+import productBoxImg from '../assets/images/miracle_gro_product_box_1785512054811.jpg';
 
 interface ProductHighlightProps {
   onNotify: (loc: string) => void;
@@ -103,7 +104,7 @@ export const ProductHighlight: React.FC<ProductHighlightProps> = ({ onNotify }) 
                   6 Containers × 1.5 lbs. Each
                 </span>
                 <img
-                  src="/assets/images/miracle_gro_product_box_1785512054811.jpg"
+                  src={productBoxImg}
                   alt="Miracle-Gro Water Soluble All Purpose Plant Food Box"
                   referrerPolicy="no-referrer"
                   className="w-full aspect-square object-cover rounded-xl mt-2"
