@@ -103,7 +103,7 @@ export const ProductHighlight: React.FC<ProductHighlightProps> = ({ onNotify }) 
                   6 Containers × 1.5 lbs. Each
                 </span>
                 <img
-                  src="/src/assets/images/miracle_gro_product_box_1785512054811.jpg"
+                  src="/assets/images/miracle_gro_product_box_1785512054811.jpg"
                   alt="Miracle-Gro Water Soluble All Purpose Plant Food Box"
                   referrerPolicy="no-referrer"
                   className="w-full aspect-square object-cover rounded-xl mt-2"
