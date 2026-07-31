@@ -1,0 +1,6 @@
+{
+  "name": "Miracle-Gro All Purpose Plant Food Guide",
+  "description": "Mobile-first affiliate recommendation and buyer guide for Miracle-Gro Water Soluble All Purpose Plant Food.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
