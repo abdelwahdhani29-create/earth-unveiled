@@ -34,7 +34,7 @@ export const FinalCta: React.FC<FinalCtaProps> = ({ onNotify }) => {
           <AmazonCtaButton
             id="final-section-amazon-cta"
             onClick={() => handleAmazonRedirect('Final Bottom Section CTA', onNotify)}
-            text="Check It Out on Amazon"
+            text="Check the Price"
           />
 
           <div className="flex items-center justify-center gap-2 text-xs text-emerald-200/80">

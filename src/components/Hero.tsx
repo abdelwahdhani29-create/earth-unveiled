@@ -198,7 +198,7 @@ export const Hero: React.FC<HeroProps> = ({ onNotify }) => {
               <AmazonCtaButton
                 id="hero-primary-amazon-cta"
                 onClick={() => handleAmazonRedirect('Hero Primary CTA', onNotify)}
-                text="Check Price on Amazon"
+                text="Check the Price"
               />
 
               <div className="text-center sm:text-left">

@@ -175,7 +175,7 @@ export const ProductHighlight: React.FC<ProductHighlightProps> = ({ onNotify }) 
                 <AmazonCtaButton
                   id="product-highlight-amazon-cta"
                   onClick={() => handleAmazonRedirect('Product Highlight Section CTA', onNotify)}
-                  text="See Price & Details on Amazon"
+                  text="Check the Price"
                 />
                 <p className="text-xs text-slate-400 mt-2 text-center sm:text-left">
                   Check current pricing, delivery options, and customer reviews on Amazon.

@@ -64,7 +64,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNotify }) => {
             id="nav-amazon-cta"
             onClick={() => handleAmazonRedirect('Navbar Header CTA', onNotify)}
             variant="nav"
-            text="Check Price on Amazon"
+            text="Check the Price"
           />
         </div>
 
@@ -124,7 +124,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNotify }) => {
                 setMobileMenuOpen(false);
                 handleAmazonRedirect('Mobile Nav Menu CTA', onNotify);
               }}
-              text="Check Price on Amazon"
+              text="Check the Price"
             />
           </div>
         </div>

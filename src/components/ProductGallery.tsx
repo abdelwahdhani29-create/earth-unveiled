@@ -173,7 +173,7 @@ export const ProductGallery: React.FC<ProductGalleryProps> = ({ onNotify }) => {
                   onClick={() => handleAmazonRedirect('Product Gallery CTA', onNotify)}
                   className="w-full min-h-[48px] px-6 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm rounded-xl shadow-md transition-all flex items-center justify-center gap-2 active:scale-98"
                 >
-                  <span>Check Current Amazon Price & Stock</span>
+                  <span>Check the Price</span>
                   <ExternalLink className="w-4 h-4" />
                 </button>
               </div>

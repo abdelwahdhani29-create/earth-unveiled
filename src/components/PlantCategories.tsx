@@ -156,7 +156,7 @@ export const PlantCategories: React.FC<PlantCategoriesProps> = ({ onNotify }) =>
               <AmazonCtaButton
                 id={`plant-category-cta-${selectedCategory.id}`}
                 onClick={() => handleAmazonRedirect(`Plant Category - ${selectedCategory.name}`, onNotify)}
-                text="Check Amazon Price"
+                text="Check the Price"
               />
               <span className="text-[11px] text-slate-500 mt-2 text-center md:text-right">
                 View Miracle-Gro details on Amazon

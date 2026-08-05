@@ -56,7 +56,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onNotify }) => {
       id: 'faq-8',
       question: 'Where can I check the current Amazon price and availability?',
       answer:
-        'You can check real-time pricing, multi-pack options, and stock status directly on Amazon by clicking any of the "Check Price on Amazon" buttons on this guide.',
+        'You can check real-time pricing, multi-pack options, and stock status directly on Amazon by clicking any of the "Check the Price" buttons on this guide.',
     },
   ];
 
@@ -117,7 +117,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onNotify }) => {
                           id="faq-item-amazon-cta"
                           onClick={() => handleAmazonRedirect('FAQ Item CTA', onNotify)}
                           variant="nav"
-                          text="Check Amazon Price Now"
+                          text="Check the Price"
                         />
                       </div>
                     )}

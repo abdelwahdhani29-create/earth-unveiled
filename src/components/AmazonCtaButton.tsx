@@ -13,7 +13,7 @@ interface AmazonCtaButtonProps {
 export const AmazonCtaButton: React.FC<AmazonCtaButtonProps> = ({
   id,
   onClick,
-  text = 'Check Price on Amazon',
+  text = 'Check the Price',
   subtext,
   variant = 'standard',
   className = '',

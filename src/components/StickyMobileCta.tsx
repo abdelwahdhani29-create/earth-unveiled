@@ -44,7 +44,7 @@ export const StickyMobileCta: React.FC<StickyMobileCtaProps> = ({ onNotify }) =>
           id="sticky-mobile-amazon-cta"
           onClick={() => handleAmazonRedirect('Sticky Mobile Bottom CTA', onNotify)}
           variant="sticky"
-          text="Check Price"
+          text="Check the Price"
         />
       </div>
     </div>
