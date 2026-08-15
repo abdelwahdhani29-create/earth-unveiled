@@ -6,23 +6,37 @@
   }
 }
 
+:root {
+  --bg-page: #FAFAF7;
+  --bg-card: #FFFFFF;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --text-muted: #5F5F5A;
+  --border-standard: #E5E5E0;
+  --border-emphasis: #D8D8D0;
+  --badge-green-bg: #E1F5EE;
+  --badge-green-text: #085041;
+}
+
 body {
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   -webkit-tap-highlight-color: transparent;
+  background-color: #FAFAF7;
+  color: #1A1A1A;
 }
 
-/* Custom scrollbar styling */
+/* Custom scrollbar styling for light theme */
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #f1f5f9;
+  background: #FAFAF7;
 }
 ::-webkit-scrollbar-thumb {
-  background: #10b981;
+  background: #D8D8D0;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #059669;
+  background: #B0B0A8;
 }
 

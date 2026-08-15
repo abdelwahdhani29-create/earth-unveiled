@@ -52,22 +52,19 @@ export const CustomerFeedback: React.FC<CustomerFeedbackProps> = () => {
   ];
 
   return (
-    <section id="customer-feedback" className="py-12 md:py-16 bg-slate-900 text-white relative overflow-hidden">
-      {/* Sleek background accent */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-emerald-900/20 blur-3xl pointer-events-none" />
-
+    <section id="customer-feedback" className="py-12 md:py-16 bg-[#FAFAF7] text-[#1A1A1A] relative overflow-hidden border-b border-[#E5E5E0]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
-          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-950/80 px-3.5 py-1.5 rounded-full border border-emerald-800">
-            <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#085041] bg-[#E1F5EE] px-3.5 py-1.5 rounded-[8px] border border-[#CBEADF]">
+            <Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500" />
             <span>Based on 500+ Verified Reviews</span>
           </div>
-          <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white mt-3 tracking-tight">
+          <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1A1A1A] mt-3 tracking-tight">
             Customer Feedback & Satisfaction Insights
           </h2>
-          <p className="text-slate-300 text-sm sm:text-base mt-2">
+          <p className="text-[#4A4A4A] text-sm sm:text-base mt-2">
             Real feedback metrics from home gardeners who use Miracle-Gro Water Soluble Plant Food.
           </p>
         </div>
@@ -77,32 +74,32 @@ export const CustomerFeedback: React.FC<CustomerFeedbackProps> = () => {
           {metrics.map((m, idx) => (
             <div
               key={idx}
-              className="bg-slate-800/80 p-6 rounded-2xl border border-slate-700/80 hover:border-emerald-500/50 transition-all duration-300 flex flex-col justify-between"
+              className="bg-white p-6 rounded-[12px] border border-[#E5E5E0] hover:border-[#D8D8D0] shadow-[0_1px_3px_rgba(0,0,0,0.06)] transition-all duration-300 flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-baseline justify-between mb-3">
-                  <span className="font-display text-3xl sm:text-4xl font-black text-emerald-400 tracking-tight">
+                  <span className="font-display text-3xl sm:text-4xl font-black text-[#085041] tracking-tight">
                     {m.percentage}
                   </span>
-                  <div className="w-8 h-8 rounded-lg bg-emerald-950 text-emerald-400 flex items-center justify-center border border-emerald-800">
+                  <div className="w-8 h-8 rounded-[8px] bg-[#E1F5EE] text-[#085041] flex items-center justify-center border border-[#CBEADF]">
                     <ThumbsUp className="w-4 h-4" />
                   </div>
                 </div>
 
                 {/* Progress bar */}
-                <div className="w-full h-2 bg-slate-700 rounded-full overflow-hidden mb-3">
+                <div className="w-full h-2 bg-[#FAFAF7] rounded-full overflow-hidden mb-3 border border-[#E5E5E0]">
                   <div
                     className={`h-full ${m.color} rounded-full`}
                     style={{ width: m.percentage }}
                   />
                 </div>
 
-                <h3 className="font-bold text-base text-white mb-1">{m.label}</h3>
-                <p className="text-slate-400 text-xs leading-relaxed">{m.desc}</p>
+                <h3 className="font-bold text-base text-[#1A1A1A] mb-1">{m.label}</h3>
+                <p className="text-[#4A4A4A] text-xs leading-relaxed">{m.desc}</p>
               </div>
 
-              <div className="mt-4 pt-3 border-t border-slate-700/60 flex items-center gap-1.5 text-[11px] text-emerald-400 font-medium">
-                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
+              <div className="mt-4 pt-3 border-t border-[#E5E5E0] flex items-center gap-1.5 text-[11px] text-[#085041] font-semibold">
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#085041]" />
                 <span>Verified buyer metric</span>
               </div>
             </div>
@@ -114,23 +111,23 @@ export const CustomerFeedback: React.FC<CustomerFeedbackProps> = () => {
           {highlights.map((item, idx) => (
             <div
               key={idx}
-              className="bg-gradient-to-b from-slate-800 to-slate-800/90 p-6 rounded-2xl border border-emerald-900/40 hover:border-emerald-700/60 transition-all flex flex-col justify-between shadow-lg"
+              className="bg-white p-6 rounded-[12px] border border-[#E5E5E0] hover:border-[#D8D8D0] transition-all flex flex-col justify-between shadow-[0_1px_3px_rgba(0,0,0,0.06)]"
             >
               <div>
                 <div className="flex items-center gap-1 mb-3">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
+                    <Star key={i} className="w-4 h-4 fill-amber-500 text-amber-500" />
                   ))}
                 </div>
 
-                <p className="text-slate-200 text-sm leading-relaxed italic mb-4">
+                <p className="text-[#4A4A4A] text-sm leading-relaxed italic mb-4">
                   "{item.quote}"
                 </p>
               </div>
 
-              <div className="pt-3 border-t border-slate-700/60 flex items-center justify-between text-xs">
-                <span className="text-slate-400 font-medium">{item.author}</span>
-                <span className="bg-emerald-950 text-emerald-300 font-semibold px-2.5 py-1 rounded-md text-[11px] border border-emerald-800">
+              <div className="pt-3 border-t border-[#E5E5E0] flex items-center justify-between text-xs">
+                <span className="text-[#5F5F5A] font-medium">{item.author}</span>
+                <span className="bg-[#E1F5EE] text-[#085041] font-semibold px-2.5 py-1 rounded-[8px] text-[11px] border border-[#CBEADF]">
                   {item.tag}
                 </span>
               </div>

@@ -56,7 +56,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onNotify }) => {
       id: 'faq-8',
       question: 'Where can I check the current Amazon price and availability?',
       answer:
-        'You can check real-time pricing, multi-pack options, and stock status directly on Amazon by clicking any of the "Check the Price" buttons on this guide.',
+        'You can check real-time pricing, multi-pack options, and stock status directly on Amazon by clicking any of the "See Price on Amazon" buttons on this guide.',
     },
   ];
 
@@ -67,18 +67,18 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onNotify }) => {
   };
 
   return (
-    <section id="faq" className="py-12 md:py-16 bg-white border-t border-slate-200">
+    <section id="faq" className="py-12 md:py-16 bg-white border-b border-[#E5E5E0]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
         
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-10">
-          <span className="text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3.5 py-1.5 rounded-full border border-emerald-200">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#085041] bg-[#E1F5EE] px-3.5 py-1.5 rounded-[8px] border border-[#CBEADF]">
             Product FAQ & Usage Answers
           </span>
-          <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-3">
+          <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1A1A1A] mt-3">
             Frequently Asked Questions
           </h2>
-          <p className="text-slate-600 text-sm sm:text-base mt-2">
+          <p className="text-[#4A4A4A] text-sm sm:text-base mt-2">
             Clear, factual answers regarding dosage, NPK ratios, and plant safety.
           </p>
         </div>
@@ -90,26 +90,26 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onNotify }) => {
             return (
               <div
                 key={faq.id}
-                className="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 hover:border-emerald-300 shadow-xs"
+                className="border border-[#E5E5E0] rounded-[12px] overflow-hidden transition-all duration-200 hover:border-[#D8D8D0] shadow-[0_1px_3px_rgba(0,0,0,0.06)]"
               >
                 <button
                   onClick={() => toggleFaq(faq.id)}
-                  className="w-full text-left p-4 sm:p-5 font-bold text-slate-900 text-base flex items-center justify-between gap-4 bg-white hover:bg-emerald-50/40 focus:outline-hidden"
+                  className="w-full text-left p-4 sm:p-5 font-bold text-[#1A1A1A] text-base flex items-center justify-between gap-4 bg-white hover:bg-[#FAFAF7] focus:outline-hidden cursor-pointer"
                   aria-expanded={isOpen}
                 >
                   <span className="flex items-center gap-2.5">
-                    <HelpCircle className="w-5 h-5 text-emerald-600 shrink-0" />
+                    <HelpCircle className="w-5 h-5 text-[#085041] shrink-0" />
                     <span>{faq.question}</span>
                   </span>
                   <ChevronDown
-                    className={`w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200 ${
-                      isOpen ? 'rotate-180 text-emerald-600' : ''
+                    className={`w-5 h-5 text-[#5F5F5A] shrink-0 transition-transform duration-200 ${
+                      isOpen ? 'rotate-180 text-[#085041]' : ''
                     }`}
                   />
                 </button>
 
                 {isOpen && (
-                  <div className="px-5 pb-5 pt-1 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-100 bg-slate-50">
+                  <div className="px-5 pb-5 pt-2 text-[#4A4A4A] text-sm sm:text-base leading-relaxed border-t border-[#E5E5E0] bg-[#FAFAF7]">
                     <p>{faq.answer}</p>
                     {faq.id === 'faq-8' && (
                       <div className="mt-3">
@@ -117,7 +117,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onNotify }) => {
                           id="faq-item-amazon-cta"
                           onClick={() => handleAmazonRedirect('FAQ Item CTA', onNotify)}
                           variant="nav"
-                          text="Check the Price"
+                          text="See Price on Amazon"
                         />
                       </div>
                     )}
@@ -129,7 +129,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onNotify }) => {
         </div>
 
         {/* Notice */}
-        <div className="mt-8 text-center text-xs text-slate-500">
+        <div className="mt-8 text-center text-xs text-[#5F5F5A]">
           * Always consult the official Miracle-Gro printed container label for up-to-date instructions.
         </div>
 

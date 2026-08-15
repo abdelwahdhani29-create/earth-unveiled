@@ -30,7 +30,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-800 antialiased selection:bg-emerald-600 selection:text-white">
+    <div className="min-h-screen flex flex-col bg-[#FAFAF7] text-[#1A1A1A] antialiased selection:bg-emerald-600 selection:text-white">
       {/* 1. Top Announcement Bar */}
       <AnnouncementBar />
 
